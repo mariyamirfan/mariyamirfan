@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mariyamirfan/Mariyamirfan/main/Banner.png" alt="Banner">
-</p>
-
 # Hi 👋, I'm Mariyam Babbar
 
 #### 🚀 Full Stack Developer | Graphics Designer | Content Creator | Trading Bot Engineer | AI & Automation Builder
